@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project Docs",
+    "description": "One living document per project with a fixed section schema, an injected catalog, and section-level read/write tools."
+  }
+}
